@@ -18,7 +18,7 @@ class Input_User(QtWidgets.QDialog):
         
         self.count_marks = self.spinBox.value()
         self.dist_marks = self.doubleSpinBox.value()
-
+        
     def chekc(self):
         count = self.spinBox.value()
         dist = self.doubleSpinBox.value()
